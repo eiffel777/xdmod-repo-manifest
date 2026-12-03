@@ -73,7 +73,7 @@
         name="xdmod-xsede"
         groups="xsede"
         remote="gmdean"
-        revision="add-sso-seesion-token"
+        revision="add-kubernetes-support"
     >
         <linkfile src="." dest="xdmod/open_xdmod/modules/xsede" />
     </project>
